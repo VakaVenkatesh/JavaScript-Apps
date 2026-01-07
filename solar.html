@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Solar System</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        margin: 0;
+        background: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      /* main container */
+      .solar-system {
+        position: relative;
+        width: 500px;
+        height: 500px;
+      }
+
+      /* sun */
+      .sun {
+        width: 90px;
+        height: 90px;
+        background: orange;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0 0 30px orange;
+      }
+
+      /* orbit */
+      .orbit {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        border: 1.5px dashed rgba(240, 235, 235, 0.3);
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        animation: rotate linear infinite;
+      }
+
+      /* planet */
+      .planet {
+        width: 12px;
+        height: 12px;
+        background: white;
+        border-radius: 50%;
+        position: absolute;
+        top: 50%;
+        right: -6px;
+        transform: translateY(-50%);
+      }
+
+      /* individual planets */
+      .mercury {
+        width: 400px;
+        height: 400px;
+        animation-duration: 4s;
+      }
+      .mercury .planet {
+        background: gray;
+      }
+
+      .venus {
+        width: 500px;
+        height: 500px;
+        animation-duration: 7s;
+      }
+      .venus .planet {
+        background: yellow;
+      }
+
+      .earth {
+        width: 600px;
+        height: 600px;
+        animation-duration: 10s;
+      }
+      .earth .planet {
+        background: blue;
+      }
+
+      .mars {
+        width: 700px;
+        height: 700px;
+        animation-duration: 14s;
+      }
+      .mars .planet {
+        background: red;
+      }
+
+      /* rotation animation */
+      @keyframes rotate {
+        from {
+          transform: translate(-50%, -50%) rotate(0deg);
+        }
+        to {
+          transform: translate(-50%, -50%) rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="solar-system">
+      <div class="sun"></div>
+
+      <div class="orbit mercury">
+        <div class="planet"></div>
+      </div>
+
+      <div class="orbit venus">
+        <div class="planet"></div>
+      </div>
+
+      <div class="orbit earth">
+        <div class="planet"></div>
+      </div>
+
+      <div class="orbit mars">
+        <div class="planet"></div>
+      </div>
+    </div>
+  </body>
+</html>

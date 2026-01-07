@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Module 3</title>
+  </head>
+  <body>
+    <p id="college"></p>
+    <ul id="students"></ul>
+
+    <script type="module">
+      import { students, college } from "./module3.js";
+
+      let studentsList = students
+        .map((student) => `<li>${student}</li>`)
+        .join("");
+      document.getElementById("students").innerHTML = studentsList;
+
+      document.getElementById(
+        "college"
+      ).innerHTML = `College: ${college.name} <br> Location: ${college.location}`;
+    </script>
+  </body>
+</html>

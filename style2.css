@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  border-radius: 50%;
+  background-color: skyblue;
+  font-size: large;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.box:hover {
+  background-color: deepskyblue;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+  transition: 1.5s ease-in-out;
+  animation: scaleRotate 1.5s linear infinite;
+}
+
+@keyframes scaleRotate {
+  from {
+    transform: scale(1.25) rotate(0deg) ease;
+  }
+  to {
+    transform: scale(1.25) rotate(360deg);
+  }
+}
+p:hover {
+  color: white;
+  cursor: pointer;
+}

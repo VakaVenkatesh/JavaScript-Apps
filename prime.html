@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Number ?</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 60vh;
+      }
+      input {
+        margin-top: 7vh;
+        border: 2px solid;
+        padding: 10px;
+        border-radius: 20px;
+      }
+      button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 15px;
+        background-color: #4409f5;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      h4 {
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Check Prime Number</h1>
+    <input type="number" id="numberInput" placeholder="Enter a number" />
+    <button onclick="checkPrime()">Check</button>
+    <h4 id="result"></h4>
+
+    <script>
+      function checkPrime() {
+        const num = Number(document.getElementById("numberInput").value);
+        let isPrime = true;
+        if (num <= 1) {
+          isPrime = false;
+        } else {
+          for (let i = 2; i <= Math.sqrt(num); i++) {
+            if (num % i === 0) {
+              isPrime = false;
+              break;
+            }
+          }
+        }
+        document.getElementById("result").innerText = isPrime
+          ? "It's a prime number!"
+          : "It's not a prime number.";
+      }
+    </script>
+  </body>
+</html>

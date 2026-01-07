@@ -1,0 +1,239 @@
+==============================
+FULL STACK DEVELOPMENT NOTES
+==============================
+
+------------------------------
+HTML Basics
+------------------------------
+Common Tags:
+div
+nav
+ul, li
+button
+
+id → unique
+class → reusable
+
+------------------------------
+CSS Basics
+------------------------------
+display: flex
+height, width
+padding
+margin
+background-color
+color
+border
+border-radius
+cursor
+
+Flexbox:
+align-items
+justify-content
+
+------------------------------
+Transitions & Animations
+------------------------------
+transition
+transform: scale(), rotate(), translate()
+
+Keyframes:
+@keyframes animationName {
+  0% {}
+  50% {}
+  100% {}
+}
+
+box-shadow used for shadow effects.
+
+------------------------------
+Positioning
+------------------------------
+static (default)
+relative
+absolute
+fixed
+
+z-index controls stacking order.
+
+
+------------------------------
+JavaScript Basics
+------------------------------
+JavaScript is the most popular client-side scripting language.
+It is an object-oriented programming language.
+Before Node.js, JavaScript was mainly used in browsers.
+Developed by Brendan Eich for form validation.
+Standardized as ECMAScript (ECMA).
+Latest versions follow ES6+ standards.
+
+------------------------------
+Data Types in JavaScript
+------------------------------
+Primitive Data Types:
+- Number
+- String
+- Boolean
+- Undefined
+- Null
+- BigInt
+- Symbol
+
+Only one numeric type exists: Number.
+Strings are written using quotes.
+If no value is assigned, it is undefined.
+typeof operator is used to check data type.
+
+Null is an object data type.
+Array is an object.
+Object is defined using {}.
+
+------------------------------
+Variables
+------------------------------
+Used to store values.
+
+Keywords:
+- var (old, redeclaration allowed)
+- let (no redeclaration)
+- const (constant, fixed value)
+
+------------------------------
+Operators
+------------------------------
+Arithmetic Operators:
++  -  *  /  %  ++  --
+
+String concatenation using +.
+If both operands are strings → concatenation.
+If both are numbers → arithmetic.
+Invalid numeric operation → NaN.
+
+Comparison Operators:
+==   (value only)
+===  (value + type)
+
+------------------------------
+Conditional Statements
+------------------------------
+1. if
+2. if-else
+3. nested if
+4. else-if ladder
+5. switch
+
+Used for decision making.
+
+------------------------------
+Loops
+------------------------------
+for loop
+while loop
+do-while loop
+
+for-in:
+Used to iterate object keys.
+
+for-of:
+Used to iterate array values.
+
+------------------------------
+Functions
+------------------------------
+function keyword is used to define a function.
+Parameters are variables in function definition.
+Arguments are values passed to the function.
+
+Arrow Functions (ES6):
+const fun = () => {}
+
+Rest Parameters:
+function fun(...args) {}
+
+Default Parameters:
+function fun(a = 10) {}
+
+forEach():
+Used to retrieve values from array.
+
+------------------------------
+Arrays
+------------------------------
+Initialization:
+let arr = [];
+
+Methods:
+push()      → add at end
+pop()       → remove from end
+shift()     → remove from start
+unshift()   → add at start
+splice()    → add/remove at specific index
+slice()     → portion of array
+
+Searching:
+indexOf()
+lastIndexOf()
+includes()
+find()
+
+Sorting:
+sort()
+
+Advanced Methods:
+map()
+filter()
+reduce()
+some()
+every()
+findIndex()
+flat()
+join()
+
+Spread Operator (...):
+Used to combine arrays.
+
+------------------------------
+Objects
+------------------------------
+Object declaration using {}.
+Access values using:
+- dot notation
+- bracket notation
+
+Object.keys()
+Object.values()
+Object.entries()
+
+------------------------------
+Node.js
+------------------------------
+Node.js allows JavaScript to run outside the browser.
+Check version:
+node -v
+
+Run file:
+node index.js
+
+------------------------------
+Express.js
+------------------------------
+Steps:
+1. Create folder
+2. npm init -y
+3. npm install express
+4. Create index.js
+5. Run: node index.js
+
+Basic Code:
+const express = require("express");
+const app = express();
+
+app.get("/", (req, res) => {
+  res.send("Hello");
+});
+
+app.listen(3000);
+
+URL Parameters:
+req.params.name
+
